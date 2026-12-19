@@ -1,0 +1,10 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://cyxf6h8rn02ro"]
+
+[ext_resource type="Shader" path="res://shaders/reflection_fade.gdshader" id="1_icy03"]
+
+[resource]
+render_priority = -1
+shader = ExtResource("1_icy03")
+shader_parameter/tint = Color(0.11, 0.11, 0.11, 1)
+shader_parameter/strength = 0.85
+shader_parameter/fade_distance = 1.2
